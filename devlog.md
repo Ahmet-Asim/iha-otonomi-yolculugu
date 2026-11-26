@@ -1,0 +1,3 @@
+- Ne yaptim: WSL2 Ubuntu 24.04, g++ 13.3, SSH GitHub baglantisi ve PPP3 destek basliklari kuruldu; hello.cpp derlendi.
+- Nerede takildim: Takilma yasanmadi, sanitizer kutuphaneleri sorunsuz baglandi.
+- Yarin ilk is: PPP3 Bolum 1 (Hello, World!) okumasi ve ilk Drill alistirmasi.
